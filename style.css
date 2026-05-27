@@ -1,0 +1,325 @@
+* {
+    margin: 0;
+    padding: 0;
+    background-color: linear-gradient(to right, #ffffff 80%, #d9d9d9 100%);
+    }
+
+.img-menu {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+aside {
+    display: flex;
+    flex-direction: column;
+    background: rgba(0, 0, 0, 0.04);
+    width: 22%;
+    height: 100vh;
+    position: fixed;
+    align-items: center;
+    padding: 45px 0;
+    justify-content: space-between;
+    box-sizing: border-box;
+}
+
+a {
+    font-family: "Montserrat", sans-serif;
+    text-decoration: none;
+    color: rgba(0, 0, 0, 0.7);
+    font-weight: bold;
+    padding: 5px 0;
+}
+
+h1 {
+    font-family: "Poppins", sans-serif;
+    font-size: 24px;
+}
+
+span {
+    font-family: "Poppins", sans-serif;
+    color: rgba(0, 0, 0, 0.8);
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.barra-lateral {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+a:hover, .link-atual {
+    color: #000000;
+    transition: color .3s ease;
+}
+
+input {
+    height: 52px;
+    width: 224px;
+    padding: 6px 40px 6px 12px;
+    box-sizing: border-box;
+    color: rgba(0, 0, 0, 0.4);
+    font-weight: 400;
+    border: 1px solid #ece4d5;
+    font-size: 14px;
+    font-family: "Montserrat", sans-serif;
+}
+
+input:focus {
+    outline: none;
+}
+
+.icone {
+    width: 20px;
+    position: absolute;
+    bottom: 60px;
+    left: 285px;
+    opacity: 0.5;
+}
+.meio{
+    display: flex;
+    height: 965px;
+    width: max-content;
+}
+
+.transparente{
+
+    font-weight: bold;
+position: relative;
+top: 260px;
+font-size: 60px;
+opacity: 0.2;
+gap: 80px;
+font-family: "Montserrat", sans-serif;
+right: 40px;
+
+}
+section{
+
+    display: flex;
+    margin-left: 22%    ;
+}
+
+.texto{ 
+position: relative;
+left: 40px;
+}
+
+span{
+    font-weight: bold;
+}
+.textoDescricao{
+    font-family: "Montserrat", sans-serif;
+    position: relative;
+    top: 200px;
+    opacity: 0.7;
+}
+
+.textoDois{
+    font-family: "Montserrat", sans-serif;
+    position: relative;
+    top: 180px;
+}
+.tituloAumento{
+    font-family: "Montserrat", sans-serif;
+    font-size: 35px;
+    position: relative;
+    top: 45px;
+}
+
+.Fotografo{
+    font-family: "Montserrat", sans-serif;
+    font-size: 35px;
+    color: goldenrod;
+}
+
+.Hello {
+    font-family: "Montserrat", sans-serif;
+    opacity: 0.6;
+    position: relative;
+    top:37px;
+}
+
+.cursiva{
+font-family: "Herr Von Muellerhoff", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 50px;
+
+}
+
+.instagram{
+     border-radius: 20%;
+    opacity: 1;
+    gap: 10px;
+    height: 35px;
+    width: 35px;
+}
+
+.twitter{
+     border-radius: 20%;
+    opacity: 1;
+    gap: 10px;
+height: 35px;
+width: 35px;
+}
+.facebook{
+     border-radius: 20%;
+opacity: 1;
+height: 35px;
+width: 35px;
+}
+.segueInsta {
+width: 100%;
+display: flex;
+justify-content: center;
+padding: 80px 34px ;
+background-color: white;
+flex-direction: column;
+align-items: center;
+gap: 80px;
+font-weight: bold;
+font-family: "Montserrat", sans-serif;
+
+}
+.imagensAA > img {
+    object-fit: cover;
+    flex-direction: row;
+    display: block;
+    width: 20%;
+    height: 200px;
+}
+.imagensAA{
+    display: flex;
+}
+
+section, footer, header {
+    margin-left: 22%;
+}
+
+footer {
+    background-color: #242423;
+}
+
+.footer-principal {
+    display: flex;
+    gap: 30px
+}
+
+.footer-principal>div {
+    display: flex;
+    flex-direction: column;
+    width: 30%;
+    gap: 40px;
+}
+
+.posicao-footer {
+    display: flex;
+    flex-direction: column;
+    padding: 96px 250px;
+    gap: 48px;
+}
+
+.titulos-footer {
+    color: #fff;
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.img-links {
+    text-decoration: none;
+    display: flex;
+}
+
+.img-links>img {
+    display: block;
+    height: 100px;
+    width: 33%;
+    object-fit: cover;
+}
+
+hr {
+    border-bottom:1px solid #242423; 
+}
+
+.copyright {
+    color: rgba(255, 255, 255, 0.5);
+    font-family: "Montserrat", Arial, sans-serif;
+    line-height: 1.8;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.datas, .info-contato {
+    display: flex;
+    flex-direction: column;
+}
+
+.datas>a {
+    display: flex;
+    text-decoration: none;
+    font-family: "Montserrat", Arial, sans-serif;
+    width: 100%;
+    font-size: 14px;
+    justify-content: space-between;
+    line-height: 3;
+    font-weight: 500;
+}
+
+.datas-info {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.datas-quant {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.info-contato {
+    gap: 20px;
+}
+
+.contato-local, .contato-virtual {
+    font-family: "Montserrat", Arial, sans-serif;
+    line-height: 1.5;;
+    display: flex;
+    text-decoration: none;
+    width: 100%;
+    font-size: 14px;
+    font-weight: 500;
+    align-items: flex-start;
+    gap: 25px;
+}
+
+.contato-local {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.contato-virtual {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.contato-virtual>img, .pin {
+    width: 18px;
+    filter: invert(1);
+}
+
+header {
+
+    height: 210px;
+    background-color: #ccb78f;
+}
+
+.TextoBranco{
+    color: white;
+}
